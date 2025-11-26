@@ -6,19 +6,38 @@
     <title>All Page</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="./src/style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </head>
 <body class="max-w-7xl h-screen m-auto">
-    <header class="flex justify-between bg-red-100 h-20 px-3 items-center">
-        <h1 class="font-bold text-2xl">Danielle <span>.</span></h1>
-        <nav class="hidden lg:flex lg:gap-5">
-            <a href="" class="hover:text-blue-600 transition-ease">Accueil</a>
-            <a href="" class="hover:text-blue-600 transition-ease">A Propos</a>
-            <a href="" class="hover:text-blue-600 transition-ease">Nos Services</a>
-            <a href="" class="hover:text-blue-600 transition-ease">Contact</a>
+
+    <!-- Mobile Version -->
+    <header class="flex justify-between h-20 px-3 items-center lg:hidden">
+        <h1 class="font-bold text-white text-2xl">Danielle <span>.</span></h1>
+        <nav hidden id="menu">
+            <a href="#accueil" class="transition-ease">Accueil</a>
+            <a href="#a_propos" class="transition-ease">A Propos</a>
+            <a href="#service" class="transition-ease">Nos Services</a>
+            <a href="#contact" class="transition-ease">Contact</a>
         </nav>
-        <button class="px-4 py-2 font-bold bg-blue-600 rounded-md">Incrivez-vous</button>
+        <button class="px-4 py-2 font-bold bg-white rounded-md">Incrivez-vous</button>
+        <div>
+            <ion-icon name="menu" class="lg:hidden" onclick="menu.hidden^=1"></ion-icon>
+        </div>
     </header>
-    <!-- <main class="">
+
+    <!-- Desktop Version -->
+    <header class="lg:flex lg:justify-between lg:items-center lg:h-20 lg:px-3 hidden">
+        <h1 class="text-2xl font-bold text-white">Danielle <span>.</span></h1>
+        <nav class=" flex gap-8 text-lg font-medium text-white">
+            <a href="#accueil" class="">Accueil</a>
+            <a href="#a_propos" class="">A Propos</a>
+            <a href="#service" class="">Nos Services</a>
+            <a href="#contact" class="">Contact</a>
+        </nav>
+        <button class="px-4 py-2 font-bold bg-white rounded-md">Incrivez-vous</button>
+    </header>
+     <main class=""> 
         <section id="hero">
             <div>
                 <h1>Transfoemer votre carriere avec Danielle</h1>
@@ -26,6 +45,6 @@
                 <button>Commencer</button>
             </div>
         </section>
-    </main> -->
+    </main> 
 </body>
 </html>
